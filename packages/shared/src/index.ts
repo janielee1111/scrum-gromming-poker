@@ -1,2 +1,2 @@
-export * from './decks';
-export * from './rooms';
+export * from './decks.js';
+export * from './rooms.js';
