@@ -16,6 +16,9 @@ Requires Node.js 24 and pnpm.
 # install all workspace dependencies from the repository root
 pnpm install
 
+# build the shared package used by the backend and frontend
+pnpm --filter @scrum-grooming-poker/shared build
+
 # run the backend
 pnpm --filter backend start:dev
 
@@ -36,4 +39,4 @@ pnpm test          # Run backend and frontend tests (Vitest)
 pnpm check         # Run lint, formatting check, type-checking, and tests
 ```
 
-The same checks run in CI on every push (`.github/workflows/ci.yml`).
+CI builds the shared package, then runs these checks on every push (`.github/workflows/ci.yml`).
